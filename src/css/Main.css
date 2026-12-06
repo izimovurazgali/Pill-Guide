@@ -1,0 +1,18 @@
+.guide-page { background: #f8fafc; color: #172554; min-height: 100vh; padding: 32px clamp(16px, 4vw, 64px) 56px; }
+.guide-header { align-items: center; display: flex; justify-content: space-between; margin: 0 auto 24px; max-width: 1180px; }
+.guide-header h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 0; }
+.guide-header__eyebrow, .drug-card__category { color: #4f46e5; font-size: .8rem; font-weight: 700; letter-spacing: .06em; margin: 0 0 6px; text-transform: uppercase; }
+.account-link, .guide-search button, .compatibility-panel button { background: #4f46e5; border: 0; border-radius: 8px; color: #fff; font: inherit; font-weight: 700; padding: 10px 14px; text-decoration: none; }
+.guide-disclaimer { background: #fff7ed; border-left: 4px solid #f97316; border-radius: 8px; box-sizing: border-box; color: #7c2d12; line-height: 1.5; margin: 0 auto 24px; max-width: 1180px; padding: 14px 16px; }
+.guide-layout { display: grid; gap: 24px; grid-template-columns: minmax(0, 1fr) 340px; margin: 0 auto; max-width: 1180px; }
+.guide-search, .compatibility-panel, .drug-details { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; box-shadow: 0 8px 24px rgba(15, 23, 42, .06); padding: 24px; }
+.guide-search label { display: block; font-weight: 700; margin-bottom: 8px; }
+.guide-search input { border: 1px solid #cbd5e1; border-radius: 9px; box-sizing: border-box; font: inherit; padding: 12px; width: 100%; }
+.guide-search__count, .compatibility-panel__hint { color: #64748b; font-size: .9rem; }
+.drug-list { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.drug-card { border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px; }.drug-card h2, .compatibility-panel h2, .drug-details h2 { margin: 0 0 8px; }.drug-card p { color: #475569; line-height: 1.45; }
+.drug-card__actions { display: flex; flex-wrap: wrap; gap: 8px; }.drug-card__actions button { cursor: pointer; }.drug-card__actions button:disabled { cursor: not-allowed; opacity: .55; }.drug-card__actions .text-button { background: #eef2ff; color: #3730a3; }
+.compatibility-panel { align-self: start; position: sticky; top: 20px; }.selected-drugs { display: grid; gap: 10px; margin: 18px 0; }.selected-drug { align-items: center; background: #eef2ff; border-radius: 8px; display: flex; font-weight: 700; justify-content: space-between; padding: 10px; }.selected-drug button { background: transparent; color: #312e81; font-size: 1.3rem; padding: 0 4px; }.selected-drug--empty { background: #f8fafc; border: 1px dashed #cbd5e1; color: #94a3b8; font-weight: 400; }
+.compatibility-result { border-radius: 10px; line-height: 1.45; padding: 14px; }.compatibility-result p { margin: 8px 0 0; }.compatibility-result--safe { background: #dcfce7; color: #166534; }.compatibility-result--warning { background: #fef3c7; color: #92400e; }.compatibility-result--danger { background: #fee2e2; color: #991b1b; }
+.drug-details { margin: 24px auto 0; max-width: 1180px; position: relative; }.close-button { background: transparent; border: 0; color: #475569; cursor: pointer; font: inherit; position: absolute; right: 20px; top: 20px; }.detail-columns { display: grid; gap: 20px; grid-template-columns: repeat(3, 1fr); }.detail-columns h3 { color: #312e81; }.detail-columns li { line-height: 1.45; margin-bottom: 8px; }.empty-state { color: #64748b; }
+@media (max-width: 760px) { .guide-page { padding: 20px 14px 40px; }.guide-header { align-items: flex-start; flex-direction: column; gap: 16px; }.guide-layout { grid-template-columns: 1fr; }.compatibility-panel { position: static; }.detail-columns { grid-template-columns: 1fr; } }
